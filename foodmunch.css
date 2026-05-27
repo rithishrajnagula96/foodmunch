@@ -1,0 +1,166 @@
+@import url('https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap');
+
+.custom-nav-link {
+    color: #323f4b;
+    font-family: "Roboto";
+}
+
+.banner-section-bg-container {
+    background-image: url("https://assets.ccbp.in/frontend/responsive-website/foodmunch-banner-bg.png");
+    background-size: cover;
+    height: 100vh;
+}
+
+.banner-heading {
+    color: white;
+    font-family: "Roboto";
+    font-size: 45px;
+    font-weight: 300px;
+}
+
+.banner-caption {
+    color: #f5f7fa;
+    font-family: "Roboto";
+}
+
+.custom-button {
+    width: 130px;
+    height: 45px;
+    color: white;
+    background-color: #d0b200;
+    border-width: 0;
+    border-radius: 8px;
+    border-style: solid;
+    margin-right: 10px;
+}
+
+.custom-buttons {
+    width: 130px;
+    height: 45px;
+    color: #d0b200;
+    background-color: transparent;
+    border-width: 1px;
+    border-radius: 8px;
+    margin-right: 10px;
+    border-style: solid;
+    border-color: #d0b200;
+}
+
+.text-center {
+    text-align: center;
+}
+
+.wcu-section {
+    background-color: #f9fbfe;
+}
+
+.wcu-section-heading {
+    font-family: "Roboto";
+    font-weight: 700;
+    font-size: 28px;
+    color: #183b56;
+}
+
+.wcu-section-description {
+    font-family: "Roboto";
+    font-size: 16px;
+    color: #5a7184;
+}
+
+.wcu-card {
+    background-color: white;
+    padding: 10px;
+    text-align: center;
+    border-style: solid;
+    border-width: 1px;
+    border-color: #e5eaf4;
+    border-radius: 16px;
+}
+
+.wcu-card-title {
+    font-weight: 500;
+    font-size: 22px;
+    font-family: "Roboto";
+    color: #323f4b;
+}
+
+.wcu-card-description {
+    font-family: "Roboto";
+    font-size: 16px;
+    color: #7b8794;
+}
+
+.offers {
+    color: #323f4b;
+    font-weight: 600;
+    font-style: italic;
+}
+
+.explore-menue-section {
+    background-color: white;
+}
+
+.menu-section-heading {
+    font-family: "Roboto";
+    font-weight: 700;
+    font-size: 25px;
+    color: #183b56;
+}
+
+.menu-item-image {
+    border-radius: 16px;
+    height: 50%;
+    width: 50%;
+}
+
+.menu-card-title {
+    color: #323f4b;
+    font-family: "Roboto";
+    font-weight: 500;
+    font-size: 18px;
+    margin-top: 24px;
+}
+
+.menu-item-link {
+    color: #d0b200;
+    font-family: "Roboto";
+    font-weight: 500;
+    font-size: 14px;
+}
+
+.hfs-heading,
+.dps-heading {
+    font-family: "Roboto";
+    font-weight: 700;
+    font-size: 28px;
+    color: #183b56;
+}
+
+.hfs-des,
+.dps-des {
+    font-family: "Roboto";
+    font-size: 16px;
+    color: #5a7184;
+}
+
+.thanking-customers-section {
+    background-color: #d0b2001a;
+    background-image: radial-gradient(#fff8db, #fae38c);
+}
+
+.follow-us-icon-container {
+    border-radius: 40px;
+    width: 80px;
+    background-color: #faf7e8;
+    height: 50px;
+    margin: 15px;
+    padding-top: 22px;
+    padding-bottom: 14px;
+    padding-right: 16px;
+    padding-left: 22px;
+}
+
+.gift-text {
+    color: #d0b200;
+    font-weight: 800;
+}
